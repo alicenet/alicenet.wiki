@@ -1,1 +1,1 @@
-- [[Automated Dependency Updates|Runbook:Dependency-Updates]]
+- [[Automated Dependency Updates|Runbook: Dependency-Updates]]
