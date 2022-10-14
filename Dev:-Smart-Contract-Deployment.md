@@ -17,7 +17,7 @@ npx hardhat compile
 npx hardhat compile
 ```
 # Generate new deployment list and deploymentArgsTemplate 
- this is a hardhat cli task located in bridge/scripts/lib/alicenetFactoryTasks.ts
+ this is a hardhat cli task located in Alicenet/bridge/scripts/lib/alicenetFactoryTasks.ts
 ```shell
 npx hardhat generate-deployment-configs
 ```
@@ -44,3 +44,7 @@ for more detail run in the Alicenet/bridge directory
 ```shell
 npx hardhat deploy-contracts --help
 ``` 
+the logic for this task can be found in 
+Alicenet/bridge/scripts/lib/alicenetFactoryTasks.ts
+to add a new deployment type, add a new case to the switch statement and associated logic.
+keep in mind that this task calls other sub cli tasks and constructor and initalizer arguements are fetched from deploymentargsTemplate in the switch case and passed to the sub task call
