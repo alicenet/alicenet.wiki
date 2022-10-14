@@ -9,9 +9,10 @@ For organization-wide guidance see the [alicenet organization wiki](https://gith
 - [[Dev: Building]]
 - [[Dev: Testing]]
 - [[Dev: Running Locally]]
+## Solidity
 - [[Dev: Smart Contract Deployment]]
 - [[Dev: Standard Practice Before Doing PR]]
-
+- [[Dev: Running Hardhat Coverage]]
 # Operations
 
 - [[Runbook]]
