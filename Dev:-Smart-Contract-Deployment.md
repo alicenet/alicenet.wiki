@@ -2,9 +2,9 @@
 
 To add a contract to the deployment list first add a custom natspec tag to the top of your solidity contract 
 
-`/// @custom:salt Lockup
+/// @custom:salt Lockup
 /// @custom:deploy-type deployCreate
-contract ContractName {}`
+contract ContractName {}
 
 Navigate to Alicenet/bridge directory, then run 
  
