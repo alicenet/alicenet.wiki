@@ -5,9 +5,9 @@ The updated version will take on the previous name so that we can reuse the test
 # Storage slot layout 
 Compare the storage slot layout of the previous version with current to ensure no storage collision.
 pending completion of this ticket [MP-875](https://madhive.atlassian.net/browse/MP-875)
-Testing 
+# Testing 
 Write tests for initializing and state migration if needed.
-Write unit tests for all new features
+Write unit tests for all new features.
 
 # Simulation Test
 Spin up a local chain with previous contract, run deploy upgrade scripts, and then walk chain to snapshot, possibly exclude this step for public staking update
