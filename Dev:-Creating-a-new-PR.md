@@ -19,7 +19,7 @@ Once you have your repository cloned, refer to the [Building Documentation](http
 
 ## Testing
 
-The last step, before creating a Pull Request to submit your work, is to make sure that all tests and linters are passing. Check [Testing](./TESTING.md) documentation for more information on how to run the unit tests and linter locally.
+The last step, before creating a Pull Request to submit your work, is to make sure that all tests and linters are passing. Check [Testing](https://github.com/alicenet/alicenet/wiki/Dev%3A-Testing) documentation for more information on how to run the unit tests and linter locally.
 
 ## Submitting your work as a Pull Request
 
