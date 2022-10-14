@@ -10,6 +10,7 @@ For organization-wide guidance see the [alicenet organization wiki](https://gith
 - [[Dev: Testing]]
 - [[Dev: Running Locally]]
 - [[Dev: Smart Contract Deployment]]
+- [[Dev: Standard Practice Before Doing PR]]
 
 # Operations
 
