@@ -9,6 +9,7 @@ For organization-wide guidance see the [alicenet organization wiki](https://gith
 - [[Dev: Building]]
 - [[Dev: Testing]]
 - [[Dev: Running Locally]]
+- [[Dev: Smart Contract Deployment]]
 
 # Operations
 
