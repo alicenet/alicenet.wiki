@@ -11,4 +11,4 @@ npm run format
 npm run lint -- --fix
 npm run lint-solidity
 ```
-Step 5: Run a Local node and walk it all the way to snapshot [[Dev: Running Locally]]## 
+Step 5: Run a Local node and walk it all the way to snapshot [[Dev: Running Locally]]
