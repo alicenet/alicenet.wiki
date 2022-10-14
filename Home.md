@@ -13,6 +13,7 @@ For organization-wide guidance see the [alicenet organization wiki](https://gith
 - [[Dev: Smart Contract Deployment]]
 - [[Dev: Standard Practice Before Doing PR]]
 - [[Dev: Running Hardhat Coverage]]
+- [[Dev: Standard Practice for Contract Upgrades]]
 # Operations
 
 - [[Runbook]]
