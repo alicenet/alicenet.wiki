@@ -207,7 +207,7 @@ npx hardhat --help
 You can speed up the ETHDKG ceremony by changing hardhat mined blocks frequency by executing the following command inside the bridge folder (`cd ./bridge`):
 
 ```shell
-npx hardhat --network dev setHardhatIntervalMining --interval AMOUNT_IN_MILLISECONDS
+npx hardhat --network dev set-local-environment-interval-mining --interval AMOUNT_IN_MILLISECONDS
 ```
 
 For a more realistic network, change the value back to the `13000` after ETHDKG has completed.
