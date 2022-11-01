@@ -27,7 +27,20 @@ git clone --recursive https://github.com/alicenet/alicenet.git
 cd alicenet
 ```
 
-If you want to help on the AliceNet development, make sure to check out our [Contribution Guide Lines](../CONTRIBUTING.md) for more details.
+If you want to help with the AliceNet development, make sure to check out our [Contribution Guide Lines](https://github.com/alicenet/alicenet/blob/main/CONTRIBUTING.md) for more details.
+
+### Working with a fork
+
+In case you are working on a fork of the AliceNet repo, make sure to add the main repository as a remote link. You can do this by running the following commands in a terminal inside your cloned fork:
+
+```shell
+git remote add upstream git@github.com:alicenet/alicenet.git
+git fetch upstream
+```
+
+This will guarantee that the build version is correctly inserted into your compiled binary. 
+
+More information about how to fork AliceNet can be seen [here](https://github.com/alicenet/alicenet/wiki/Dev%3A-Creating-a-new-PR).
 
 ## Installing dependencies
 
