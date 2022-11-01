@@ -210,32 +210,32 @@ You can speed up the ETHDKG ceremony by changing hardhat mined blocks frequency 
 npx hardhat --network dev set-local-environment-interval-mining --interval AMOUNT_IN_MILLISECONDS
 ```
 
-For a more realistic network, change the value back to the `13000` after ETHDKG has completed.
+The minimum safe value for `AMOUNT_IN_MILLISECONDS` in order to safely complete the ETHDKG locally is `2500`. For a more realistic network, change the value to `13000`.
 
 ### Minting ALCA (AToken/AliceNet Staking Tokens)
 
 Inside the bridge folder, you will be able to mint ALCA by running the following command:
 
 ```shell
-npx hardhat --network dev mintATokenTo --factory-address ALICENET_FACTORY_ADDRESS --amount AMOUNT --to ETHEREUM_ADDRESS
+npx hardhat --network dev mint-alca-To --factory-address ALICENET_FACTORY_ADDRESS --amount AMOUNT --to ETHEREUM_ADDRESS
 ```
 
 For instance, assuming the addresses that we got from the [deployment section](#deploying-the-alicenet-ethereum-smart-contracts-locally):
 
 ```shell
-npx hardhat --network dev mintATokenTo --factory-address 0x0b1F9c2b7bED6Db83295c7B5158E3806d67eC5bc --amount 1000000000000 --to 0x546F99F244b7B58B855330AE0E2BC1b30b41302F
+npx hardhat --network dev mint-alca-To --factory-address 0x0b1F9c2b7bED6Db83295c7B5158E3806d67eC5bc --amount 1000000000000 --to 0x546F99F244b7B58B855330AE0E2BC1b30b41302F
 ```
 
 You can check the AToken (ALCA) balance with:
 
 ```shell
-npx hardhat --network dev getATokenBalance --factory-address ALICENET_FACTORY_ADDRESS --account ETHEREUM_ADDRESS
+npx hardhat --network dev get-alca-balance --factory-address ALICENET_FACTORY_ADDRESS --account ETHEREUM_ADDRESS
 ```
 
 Using the example above:
 
 ```shell
-npx hardhat --network dev getATokenBalance --factory-address 0x0b1F9c2b7bED6Db83295c7B5158E3806d67eC5bc --account 0x546F99F244b7B58B855330AE0E2BC1b30b41302F
+npx hardhat --network dev get-alca-balance --factory-address 0x0b1F9c2b7bED6Db83295c7B5158E3806d67eC5bc --account 0x546F99F244b7B58B855330AE0E2BC1b30b41302F
 ```
 
 You should see something like this on your terminal:
@@ -249,25 +249,25 @@ BigNumber { value: "1000000000000" }
 Inside the bridge folder, you will be able to mint ALCB by running the following command:
 
 ```shell
-npx hardhat --network dev mintBTokenTo --factory-address ALICENET_FACTORY_ADDRESS --amount MIN_AMOUNT_MINTED_EXPECTED --num-wei AMOUNT_OF_ETHER_TO_BUY_BTOKEN --to ETHEREUM_ADDRESS
+npx hardhat --network dev mint-alcb-to --factory-address ALICENET_FACTORY_ADDRESS --amount MIN_AMOUNT_MINTED_EXPECTED --num-wei AMOUNT_OF_ETHER_TO_BUY_BTOKEN --to ETHEREUM_ADDRESS
 ```
 
 For instance, assuming the addresses that we got from the [deployment section](#deploying-the-alicenet-ethereum-smart-contracts-locally):
 
 ```shell
-npx hardhat --network dev mintBTokenTo --factory-address 0x0b1F9c2b7bED6Db83295c7B5158E3806d67eC5bc --amount 1 --to 0x546F99F244b7B58B855330AE0E2BC1b30b41302F --num-wei 5555555555555
+npx hardhat --network dev mint-alcb-to --factory-address 0x0b1F9c2b7bED6Db83295c7B5158E3806d67eC5bc --amount 1 --to 0x546F99F244b7B58B855330AE0E2BC1b30b41302F --num-wei 5555555555555
 ```
 
 Now, you can check the BToken (ALCB) balance with:
 
 ```shell
-npx hardhat --network dev getBTokenBalance --factory-address ALICENET_FACTORY_ADDRESS --account ETHEREUM_ADDRESS
+npx hardhat --network dev get-alcb-balance --factory-address ALICENET_FACTORY_ADDRESS --account ETHEREUM_ADDRESS
 ```
 
 Using the example above:
 
 ```shell
-npx hardhat --network dev getBTokenBalance --factory-address 0x0b1F9c2b7bED6Db83295c7B5158E3806d67eC5bc --account 0x546F99F244b7B58B855330AE0E2BC1b30b41302F
+npx hardhat --network dev get-alcb-balance --factory-address 0x0b1F9c2b7bED6Db83295c7B5158E3806d67eC5bc --account 0x546F99F244b7B58B855330AE0E2BC1b30b41302F
 ```
 
 You should see something like this on your terminal:
@@ -281,7 +281,7 @@ BigNumber { value: "558374317491666" }
 In order to do AliceNet transactions, one have to have deposited BTokens (ALCB) into the AliceNet side chain to pay for the transaction gas. On your local testnet, you can deposit ALCB into the side chain with:
 
 ```shell
-npx hardhat --network dev virtualMintDeposit --factory-address ALICENET_FACTORY_ADDRESS --account-type ACCOUNT_TYPE --deposit-owner-address ACCOUNT_ADDRESS --deposit-amount AMOUNT
+npx hardhat --network dev virtual-mint-deposit --factory-address ALICENET_FACTORY_ADDRESS --account-type ACCOUNT_TYPE --deposit-owner-address ACCOUNT_ADDRESS --deposit-amount AMOUNT
 ```
 
 The `ACCOUNT_TYPE` will be the type of account (elliptic curve used to generate the address) that you have inside the AliceNet chain. It will be `1` for `secp256k1` addresses and `2` for `BN128` addresses.
@@ -289,7 +289,7 @@ The `ACCOUNT_TYPE` will be the type of account (elliptic curve used to generate 
 Assuming the addresses that we got from the [deployment section](#deploying-the-alicenet-ethereum-smart-contracts-locally), you can a deposit to the main account with:
 
 ```shell
-npx hardhat --network dev virtualMintDeposit --factory-address 0x0b1F9c2b7bED6Db83295c7B5158E3806d67eC5bc --account-type 1 --deposit-owner-address "0x546F99F244b7B58B855330AE0E2BC1b30b41302F" --deposit-amount 1000000000000000
+npx hardhat --network dev virtual-mint-deposit --factory-address 0x0b1F9c2b7bED6Db83295c7B5158E3806d67eC5bc --account-type 1 --deposit-owner-address "0x546F99F244b7B58B855330AE0E2BC1b30b41302F" --deposit-amount 1000000000000000
 ```
 
 In your terminal, you should see something like this:
