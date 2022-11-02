@@ -176,6 +176,8 @@ With this method the address of the contract is calculated at deploy time based 
 -   Contract's creation code along with initialization parameters
 
 | :exclamation:This operation allows the use of the same values for different deployments which allows a contract to be deployed on the same address (providing the previous version has been self destructed)    |
+|-----------------------------------------|
+
 
 This method can be implemented in Solidity as follows:
 
