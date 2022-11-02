@@ -46,9 +46,7 @@ Contract Development
 
 Take for example a simple Smart Contract like this one:
 
-```
-
-contract Test {
+```contract Test {
 
    uint8 a;
 
@@ -58,9 +56,7 @@ contract Test {
 
    }
 
-}
-
-```
+}```
 
 Upon Smart Contract compilation, two arrays of bytes with EVM opcodes (bytecodes) are generated:
 
@@ -74,11 +70,7 @@ This is the code that will be stored on-chain and it holds the logic of the smar
 
 For the example above the runtime bytecode is:
 
-|
-
-6080604052600080fdfea26469706673582212209a4abe04ec0a018b5dae76c89076a279d96e8930a84eba900e6b4cb494ab638c64736f6c63430008100033
-
- |
+```6080604052600080fdfea26469706673582212209a4abe04ec0a018b5dae76c89076a279d96e8930a84eba900e6b4cb494ab638c64736f6c63430008100033```
 
 ### Creation Bytecode
 
@@ -94,11 +86,7 @@ Apart from the Runtime Bytecode itself, this code includes:
 
 For the example above the creation bytecode is: (in red, the included runtime bytecode)
 
-|
-
-6080604052348015600f57600080fd5b5060aa6000806101000a81548160ff021916908360ff160217905550603f8060386000396000f3fe6080604052600080fdfea26469706673582212209a4abe04ec0a018b5dae76c89076a279d96e8930a84eba900e6b4cb494ab638c64736f6c63430008100033
-
- |
+```6080604052348015600f57600080fd5b5060aa6000806101000a81548160ff021916908360ff160217905550603f8060386000396000f3fe6080604052600080fdfea26469706673582212209a4abe04ec0a018b5dae76c89076a279d96e8930a84eba900e6b4cb494ab638c64736f6c63430008100033```
 
 Contract Deployment
 -------------------
@@ -147,9 +135,7 @@ With this method the address of the contract is calculated at deploy time based 
 
 This method can be implemented in Solidity as follows:
 
-|
-
-function getAddress(address _origin, uint _nonce) public  pure  returns (address) {
+```function getAddress(address _origin, uint _nonce) public  pure  returns (address) {
 
    bytes  memory data;
 
@@ -167,9 +153,7 @@ function getAddress(address _origin, uint _nonce) public  pure  returns (address
 
    return  address(keccak256(data));
 
-}
-
- |
+}```
 
 To create contracts with this method CREATE EVM opcode must be used.
 
@@ -193,9 +177,7 @@ NOTE: This operation allows the use of the same values for different deployments
 
 This method can be implemented in Solidity as follows:
 
-|
-
-function  getAddress(bytes  memory bytecode, uint _salt)
+```function  getAddress(bytes  memory bytecode, uint _salt)
 
     public
 
@@ -215,9 +197,7 @@ function  getAddress(bytes  memory bytecode, uint _salt)
 
     return  address(uint160(uint(hash)));
 
-}
-
- |
+}```
 
 To create contracts with this method CREATE2 EVM opcode must be used.
 
