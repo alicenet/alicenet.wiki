@@ -148,9 +148,8 @@ In the case we are deploying an upgradable contract (i.e that will be behind a p
 ## Proxy Deployment
 This procedure deploys the metamorphic code (0x6020363636335afa1536363636515af43d36363e3d36f3), which will at construction:
 1. Get the current _implementationAddress in the factory (msg.sender/caller) via a staticCall.
-2. Then it will perform a delegateCall to the _implementationAddress to execute that runtimeBytecode of the template (which is actually a creationByteCode of another contract) as its own creation ByteCode.
-I.e This will yield any contract that we want to deploy at a deterministic location using the same creation ByteCode.
-
+2. Perform a delegateCall to the _implementationAddress to execute that runtimeBytecode of the template (which is actually a creationByteCode of another contract) as its own creation ByteCode. This will yield any contract that we want to deploy at a deterministic location using the same creation ByteCode.
+This is the mnemonic of metamorphic bytecode:
 ```
                 00 60 PUSH1     20
                 02 36 CALLDATASIZE          20
