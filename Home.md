@@ -28,6 +28,8 @@ For organization-wide guidance see the [alicenet organization wiki](https://gith
 
 # Concepts
 
+- [[Factory Pattern Overview]]
+- [[Alicenet Factory]]
 - [[Metamorphic Proxy Contract]]
 
 # Environments
