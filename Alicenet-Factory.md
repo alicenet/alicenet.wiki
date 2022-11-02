@@ -2,7 +2,7 @@ Minimal Proxy Contracts (EIP-1167)
 ----------------------------------
 
 This standard, described in <https://eips.ethereum.org/EIPS/eip-1167> allows multiple contracts to share the same implementation with minimal deployment costs.
-
+To simply and cheaply clone contract functionality in an immutable way, this standard specifies a minimal bytecode implementation that delegates all calls to a known, fixed address.
 The exact runtime bytecode of the standard clone contract is this:
 
 ```
