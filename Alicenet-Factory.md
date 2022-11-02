@@ -46,7 +46,7 @@ Contract Development
 
 Take for example a simple Smart Contract like this one:
 
-|
+```
 
 contract Test {
 
@@ -60,7 +60,7 @@ contract Test {
 
 }
 
- |
+```
 
 Upon Smart Contract compilation, two arrays of bytes with EVM opcodes (bytecodes) are generated:
 
