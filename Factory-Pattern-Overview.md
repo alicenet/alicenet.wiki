@@ -1,13 +1,8 @@
-Alicenet Factory
-
-Deterministic address factory
-
-Metamorphic Contracts
 
 Smart Contracts Deployment Overview
 ===================================
 
-Contract Development
+Contract Compilation
 --------------------
 
 Take for example a simple Smart Contract like this one:
