@@ -35,7 +35,7 @@ Wherein the bytes at indices 10 - 29 (inclusive) are replaced with the 20 byte a
 
 On the other hand, this is disassembly of a minimal proxy creation bytecode:
 
-|
+```
 0x00  3d RETURNDATASIZE
 0x01  60 PUSH1
 0x02 s1 runtime code size
@@ -46,8 +46,8 @@ On the other hand, this is disassembly of a minimal proxy creation bytecode:
 0x07  39 CODECOPY
 0x08  81 DUP2
 0x09 f3 RETURN
-
-| exclamation: NOTE: as an effort to reduce gas costs as much as possible, the above bytecode depends on EIP-211 specification: returndatasize returns zero prior to any calls within the call-frame. (returndatasize uses 1 less gas than dup*)|
+```
+|exclamation: NOTE: as an effort to reduce gas costs as much as possible, the above bytecode depends on EIP-211 specification: returndatasize returns zero prior to any calls within the call-frame. (returndatasize uses 1 less gas than dup*)|
 |---|
 
 Metamorphic Contracts
