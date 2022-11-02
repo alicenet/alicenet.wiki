@@ -6,7 +6,7 @@ Metamorphic Contracts
 
 [Smart Contracts Deployment Overview](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.y8t6b9hjc5ww)
 
-[Contract Compilation]
+[Contract Compilation][Contract Compilation]
 
 [Runtime Bytecode](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.jflkrxoe4tj1)
 
