@@ -139,3 +139,35 @@ The following Alicenet Factory code does the following:
    }
 
 ```
+### Deployment
+The deployment of a contract through Alicenet involves two steps:
+1 Deploy a template contract and register its address in the factory in the _implementationAddress. This template will basically copy any creation ByteCode sent and put it as its runtime Bytecode using a universal code copy. In the case we are deploying an upgradable contract (i.e that will be behind a proxy), we don't need to send the creationByteCode nor deploy the template since we already deployed it at the factory constructor.
+2 Deploy the metamorphic proxy code (0x6020363636335afa1536363636515af43d36363e3d36f3), which will at construction:
+2.1 Get the current _implementationAddress in the factory (msg.sender/caller) via a staticCall.
+2.2 Then it will perform a delegateCall to the _implementationAddress to execute that runtimeBytecode of the template (which is actually a creationByteCode of another contract) as its own creation ByteCode.
+I.e This will yield any contract that we want to deploy at a deterministic location using the same creation ByteCode.
+
+```
+                00 60 PUSH1     20
+                02 36 CALLDATASIZE          20
+                03 36 CALLDATASIZE          0 | 20
+                04 36 CALLDATASIZE          0 | 0 | 20
+                05 33 CALLER                0 | 0 | 0 | 20
+                06 5a GAS                   CALLER | 0 | 0 | 0 | 20
+                07 fa STATICCALL            GAS | CALLER | 0 | 0 | 0 | 20
+                08 15 ISZERO                tmeplateaddress
+                09 36 CALLDATASIZE          0
+                0a 36 CALLDATASIZE          0 | 0
+                0b 36 CALLDATASIZE          0 | 0 | 0
+                0c 36 CALLDATASIZE          0 | 0 | 0 | 0
+                0d 51 MLOAD                 0 | 0 | 0 | 0 | 0
+                0e 5a GAS                   address | 0 | 0 | 0 | 0
+                0f f4 DELEGATECALL          GAS | address | 0 | 0 | 0 | 0
+                10 3d RETURNDATASIZE
+                11 36 CALLDATASIZE          RETURNDATASIZE
+                12 36 CALLDATASIZE
+                13 3e RETURNDATACOPY
+                14 3d RETURNDATASIZE
+                15 36 CALLDATASIZE
+                16 f3 RETURN
+```
