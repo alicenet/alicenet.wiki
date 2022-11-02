@@ -98,24 +98,16 @@ Template Contracts used by Alicenet are basically an optimized version of EIP116
 This approach defines the creation bytecode for a minimal proxy as follows:
 
 ```
-
 0x00 38 CODESIZE
-
 0x01 58 PC
-
 0x02 58 PC
-
 0x03 39 CODECOPY
-
 0x04 38 CODESIZE
-
 0x05 60 PUSH1
-
 0x06 09 0x09
-
 0x07 F3 RETURN
 ```
-The resultant creation code "38585839386009F3" when compared with EIP1167 is 2 bytes shorter, down from 10.
+The resultant creation code "38585839386009F3" is denominated UNIVERSAL_DEPLOY_CODE and when compared with EIP1167 is 2 bytes shorter, down from 10.
 
 It also does not need to change when the runtime code is different meaning it requires less computation to handle edge cases.
 
