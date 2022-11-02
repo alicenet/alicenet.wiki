@@ -4,40 +4,6 @@ Deterministic address factory
 
 Metamorphic Contracts
 
-[Smart Contracts Deployment Overview](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.y8t6b9hjc5ww)
-
-[Contract Compilation][Contract Compilation]
-
-[Runtime Bytecode](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.jflkrxoe4tj1)
-
-[Creation Bytecode](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.z4jyocrkv0j2)
-
-[Contract Deployment](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.gxxfs1iunivi)
-
-[Contract Initialization](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.nfysnhdpai2o)
-
-[Contract Creation](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.ctidw1irdtbs)
-
-[Non Manageable](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.5m9jofg6c6zf)
-
-[Manageable](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.9v0kg3jpuk1q)
-
-[Factory Contracts](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.2jwskpmeghg)
-
-[Alicenet Factory](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.9ng7vkwqryd4)
-
-[Metamorphic Contracts](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.80ybrjbmdxb3)
-
-[Deployment](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.godzwirarisl)
-
-[Template Contracts](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.z0ra2l9gvtwn)
-
-[Upgradeable proxies](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.kow3bwbg9vxo)
-
-[Proxy Contract](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.qf0wy554ytw1)
-
-[Deploying Upgradeable Proxies](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.oeyqwnvlexq)
-
 Smart Contracts Deployment Overview
 ===================================
 
