@@ -31,7 +31,7 @@ For organization-wide guidance see the [alicenet organization wiki](https://gith
 - [[Factory Pattern Overview]]
 - [[Alicenet Factory]]
 - [[Metamorphic Proxy Contract]]
-
+- [[Hardhat/Geth wait confirmations]]
 # Environments
 
 - [[Production Environment]]
