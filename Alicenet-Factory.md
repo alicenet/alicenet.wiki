@@ -5,7 +5,7 @@ This standard, described in <https://eips.ethereum.org/EIPS/eip-1167> allows mul
 
 The exact runtime bytecode of the standard clone contract is this:
 
-```sssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+```
            0x00000000      36             calldatasize          cds
            0x00000001      3d             returndatasize        0 cds
            0x00000002      3d             returndatasize        0 0 cds
