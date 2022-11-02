@@ -181,7 +181,8 @@ With this method the address of the contract is calculated at deploy time based 
 
 This method can be implemented in Solidity as follows:
 
-```function  getAddress(bytes  memory bytecode, uint _salt)
+```
+function  getAddress(bytes  memory bytecode, uint _salt)
 
     public
 
@@ -201,15 +202,13 @@ This method can be implemented in Solidity as follows:
 
     return  address(uint160(uint(hash)));
 
-}```
+}
+```
 
 To create contracts with this method CREATE2 EVM opcode must be used.
 
-|
-
-NOTE: Since one of the parameters to compute a contract address is the creation code itself, it'd seem that a contract could not be re-deployed on the same address with different logic. Further on this document will show how to overcome this limitation.
-
- |
+| :exclamation: Since one of the parameters to compute a contract address is the creation code itself, it'd seem that a contract could not be re-deployed on the same address with different logic. Further on this document will show how to overcome this limitation.|
+|-----------------------------------------|
 
 Factory Contracts
 -----------------
@@ -313,7 +312,7 @@ A point to consider is that during deployment the metamorphic contract calls bac
 
 ```
 
-Template Contracts
+##Template Contracts
 ------------------
 
 Template Contracts used by Alicenet are basically an optimized version of EIP1167 minimal proxy standard .
