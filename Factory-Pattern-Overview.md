@@ -49,7 +49,7 @@ Apart from the Runtime Bytecode itself, this code includes:
 
 -   Storage variables initialization
 
-For the example above the creation bytecode is: (in red, the included runtime bytecode)
+For the example above the creation bytecode is: (in between "**", the included runtime bytecode)
 
 ```
 6080604052348015600f57600080fd5b5060aa6000806101000a81548160ff021916908360ff160217905550603f8060386000396000f3fe**6080604052600080fdfea26469706673582212209a4abe04ec0a018b5dae76c89076a279d96e8930a84eba900e6b4cb494ab638c64736f6c63430008100033**
