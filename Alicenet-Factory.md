@@ -41,7 +41,7 @@ On the other hand, this is the disassembly of a minimal proxy creation bytecode:
 0x02  s1 runtime code size
 0x03  80 DUP1
 0x04  60 PUSH1
-0x05  s2 setup code size
+0x05  s2 creation code size
 0x06  3d RETURNDATASIZE
 0x07  39 CODECOPY
 0x08  81 DUP2
@@ -59,7 +59,8 @@ A Metamorphic Contract it's a contract that can be re-deployed while maintaining
 
 -   There is no need to store contract addresses, just the salts that generate them.
 
-Alicenet Factory resolves this by always using a fixed creation bytecode that operates as a proxy so the salt is the actual parameter that defines the contract address. This allows the creation of Metamorphic Contracts.
+As mentioned in [[Factory Pattern Overview]] one of the parameters to compute a contract address is the creation code itself, so it'd seem that a contract could not be re-deployed on the same address with different logic.
+Alicenet Factory resolves this by always using a fixed creation bytecode that operates as a proxy leaving the salt as the only actual parameter that defines the contract address. This allows the creation of Metamorphic Contracts.
 
 ### Deployment 
 
@@ -113,10 +114,12 @@ When a metamorphic contract delegates call into a template contract, it is essen
 
 The following Alicenet Factory code does the following:
 
--   Deploys the creation bytecode specified as a parameter
--   Updates the implementation variable with the deployed address
+- Takes the runtime bytecode specified as a parameter
+- Appends the universal deploy code at the begining
+- Creates a contract with the resultant bytecode
+- Updates the implementation variable with the deployed address
 
-```javascript
+```
  function  _deployTemplate(bytes  calldata deployCode_) internal  returns (address contractAddr) {
        assembly {
            //get the next free pointer
