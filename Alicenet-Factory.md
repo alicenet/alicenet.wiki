@@ -115,8 +115,7 @@ This approach defines the creation bytecode for a minimal proxy as follows:
 
 0x07 F3 RETURN
 ```
-
-When compared with EIP1167, the creation code above is 2 bytes shorter, down from 10.
+The resultant creation code "38585839386009F3" when compared with EIP1167 is 2 bytes shorter, down from 10.
 
 It also does not need to change when the runtime code is different meaning it requires less computation to handle edge cases.
 
