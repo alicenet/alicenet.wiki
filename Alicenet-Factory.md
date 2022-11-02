@@ -102,19 +102,16 @@ This approach defines the creation bytecode for a minimal proxy as follows:
 ```
 
 
-The resultant creation code "38585839386009F3" is denominated UNIVERSAL_DEPLOY_CODE and when compared with EIP1167 is 2 bytes shorter, down from 10.
+The resultant creation code "38585839386009F3" is denominated UNIVERSAL_DEPLOY_CODE in Alicenet and when compared with EIP1167 is 2 bytes shorter, down from 10.
+This code basically returns whatever comes after return opcode (F3) as runtime code, so two subsequent deployments with different runtime bytecode will have the same creation bytecode allowing to calculate for the same deployment address. This universal code does not need to change when the runtime codes have different lengths meaning it requires less computation to handle edge cases.
 
-It also does not need to change when the runtime code is different meaning it requires less computation to handle edge cases.
-
-Template contracts are contracts with initialization code deployed in the runtime code portion of the template contract. This is done by appending an 8 byte universal code copy byte code to the beginning of any smart contract deployment code. 
-
-During deployment, in the constructor phase, this bytecode will return all values after it to the contract runtime code location. 
+Template contracts are contracts with initialization code deployed in the runtime code portion of the template contract. This is done by appending an 8 byte universal code copy byte code to the beginning of any smart contract deployment code. During deployment, in the constructor phase, this bytecode will return all values after it to the contract runtime code location. 
 
 When a metamorphic contract delegates call into a template contract, it is essentially running the constructor with arguments already deployed at the template location and returning the contract byte code to the runtime section of the metamorphic contract.
 
 The following Alicenet Factory code does the following:
 
-- Takes the runtime bytecode specified as a parameter
+- Takes the deployment bytecode specified as a parameter
 - Appends the universal deploy code at the begining
 - Creates a contract with the resultant bytecode
 - Updates the implementation variable with the deployed address
