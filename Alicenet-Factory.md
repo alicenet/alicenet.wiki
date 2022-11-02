@@ -312,7 +312,7 @@ A point to consider is that during deployment the metamorphic contract calls bac
 
 ```
 
-##Template Contracts
+Template Contracts
 ------------------
 
 Template Contracts used by Alicenet are basically an optimized version of EIP1167 minimal proxy standard .
