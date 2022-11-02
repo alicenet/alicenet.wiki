@@ -170,9 +170,6 @@ function  getAddress(bytes  memory bytecode, uint _salt)
 
 To create contracts with this method CREATE2 EVM opcode must be used.
 
-| :exclamation: Since one of the parameters to compute a contract address is the creation code itself, it'd seem that a contract could not be re-deployed on the same address with different logic. Further on this document will show how to overcome this limitation.|
-|-----------------------------------------|
-
 Factory Contracts
 -----------------
 
