@@ -3,6 +3,12 @@ Alicenet Factory
 Deterministic address factory
 
 Metamorphic Contracts
+| :exclamation:  This is very important   |
+|-----------------------------------------|
+
+
+| :zap:        Ignore at your own risk!   |
+|-----------------------------------------|
 
 [Smart Contracts Deployment Overview](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.y8t6b9hjc5ww)
 
