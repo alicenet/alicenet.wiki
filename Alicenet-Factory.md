@@ -3,12 +3,6 @@ Alicenet Factory
 Deterministic address factory
 
 Metamorphic Contracts
-| :exclamation:  This is very important   |
-|-----------------------------------------|
-
-
-| :zap:        Ignore at your own risk!   |
-|-----------------------------------------|
 
 [Smart Contracts Deployment Overview](https://docs.google.com/document/d/1hWUMZSQ13NgDOajN1YH20GqTmcSQDBX684xO8kdWrbE/edit#heading=h.y8t6b9hjc5ww)
 
@@ -181,11 +175,7 @@ With this method the address of the contract is calculated at deploy time based 
 
 -   Contract's creation code along with initialization parameters
 
-|
-
-NOTE: This operation allows the use of the same values for different deployments which allows a contract to be deployed on the same address (providing the previous version has been self destructed) 
-
- |
+| :exclamation:This operation allows the use of the same values for different deployments which allows a contract to be deployed on the same address (providing the previous version has been self destructed)    |
 
 This method can be implemented in Solidity as follows:
 
