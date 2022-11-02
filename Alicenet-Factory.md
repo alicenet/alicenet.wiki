@@ -142,10 +142,10 @@ The following Alicenet Factory code does the following:
 Contract Deployment
 ------------------
 The deployment of a contract through Alicenet Factory involves two steps:
-1 Deploy a template contract and register its address in the factory in the _implementationAddress. This template will basically copy any creation ByteCode sent and put it as its runtime Bytecode using a universal code copy. In the case we are deploying an upgradable contract (i.e that will be behind a proxy), we don't need to send the creationByteCode nor deploy the template since we already deployed it at the factory constructor.
-2 Deploy the metamorphic proxy code (0x6020363636335afa1536363636515af43d36363e3d36f3), which will at construction:
-..1 Get the current _implementationAddress in the factory (msg.sender/caller) via a staticCall.
-..2 Then it will perform a delegateCall to the _implementationAddress to execute that runtimeBytecode of the template (which is actually a creationByteCode of another contract) as its own creation ByteCode.
+1. Deploy a template contract and register its address in the factory in the _implementationAddress. This template will basically copy any creation ByteCode sent and put it as its runtime Bytecode using a universal code copy. In the case we are deploying an upgradable contract (i.e that will be behind a proxy), we don't need to send the creationByteCode nor deploy the template since we already deployed it at the factory constructor.
+2. Deploy the metamorphic proxy code (0x6020363636335afa1536363636515af43d36363e3d36f3), which will at construction:
+..1. Get the current _implementationAddress in the factory (msg.sender/caller) via a staticCall.
+..2. Then it will perform a delegateCall to the _implementationAddress to execute that runtimeBytecode of the template (which is actually a creationByteCode of another contract) as its own creation ByteCode.
 I.e This will yield any contract that we want to deploy at a deterministic location using the same creation ByteCode.
 
 ```
