@@ -28,9 +28,11 @@ For organization-wide guidance see the [alicenet organization wiki](https://gith
 
 # Concepts
 
+## AliceNet Smart Contract Factory
 - [[Smart Contract Compilation and Deployment]]
 - [[Alicenet Factory]]
 - [[Metamorphic Proxy Contract]]
+
 # Environments
 
 - [[Production Environment]]
