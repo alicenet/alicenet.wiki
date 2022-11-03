@@ -1,7 +1,3 @@
-
-Smart Contracts Deployment Overview
-===================================
-
 Before we dive into the details of how the AliceNet smart contract factory works, we need to review some concepts about the deployment of the smart contract. If you already know about the differences between the `creation Bytecode` and the `runtime Bytecode` and how a smart contract is deployed, feel free to skip this section.
  
 Contract Compilation and Bytecodes
