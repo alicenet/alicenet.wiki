@@ -3,7 +3,7 @@ The AliceNet Smart contract factory leverages the use of metamorphic contracts i
 Metamorphic Contracts
 ---------------------
 
-A Metamorphic Contract is a contract that can be redeployed while maintaining its immutable original address. This approach allows the establishment of a deterministic address contract environment, which provides important advantages such as:
+A Metamorphic Contract is a contract that can be redeployed while maintaining its immutable original address. This approach relies on the CREATE2 method and allows the establishment of a deterministic address contract environment, which provides important advantages such as:
 
 - An access control system can be defined based on the contract's immutable addresses.
 - There is no need to store contract addresses, just the salts that generate them.
