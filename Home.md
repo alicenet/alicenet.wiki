@@ -31,7 +31,7 @@ For organization-wide guidance see the [alicenet organization wiki](https://gith
 ## AliceNet Smart Contract Factory
 - [[Smart Contract Compilation and Deployment]]
 - [[Smart Contract Factory]]
-- [[Metamorphic Contracs]]
+- [[Metamorphic Contracts]]
 - [[Alicenet Smart Contract Factory]]
 - [[Metamorphic Proxy Contract]]
 
