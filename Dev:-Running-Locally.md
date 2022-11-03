@@ -118,7 +118,7 @@ Registering Validators
 Setting the setMinimumIntervalBetweenSnapshots to 10
 ```
 
-In case you want to interact with ALCB and ALCA tokens using metamask and the AliceNet wallet, save the addresses of the `AliceNetFactory`, `ALCA` and `ALCB` contracts. In the example above, they are at: `0x0b1F9c2b7bED6Db83295c7B5158E3806d67eC5bc`, `0x4426F1939966427C436c565a4532e41028c60301` and `0x3e4b55722e041c0FC55A90B6EBa50EA5d3f7c02A` respectively.
+In case you want to interact with ALCB and ALCA tokens using metamask and the AliceNet wallet, save the addresses of the `AliceNetFactory`, `ALCA`, and `ALCB` contracts. In the example above, they are at: `0x0b1F9c2b7bED6Db83295c7B5158E3806d67eC5bc`, `0x4426F1939966427C436c565a4532e41028c60301` and `0x3e4b55722e041c0FC55A90B6EBa50EA5d3f7c02A` respectively.
 
 ## Running the validators node
 
@@ -128,7 +128,7 @@ The next step, is to start the AliceNet validator nodes. For each validator, ope
 ./scripts/main.sh validator {# for the validator you want to start}
 ```
 
-Now, you need to wait for all validators to peer up. In the validator's terminal, check for the following log entry `Peers=24/x/3/0`. This log gives you an idea on how many validator have been discovered in the network for the selected validator. You will see the `x` value increasing overtime. Eg: if you initialized 5 validator the Peers value looks like:
+Now, you need to wait for all validators to peer up. In the validator's terminal, check for the following log entry `Peers=24/x/3/0`. This log gives you an idea of how many validators have been discovered in the network for the selected validator. You will see the `x` value increasing over time. Eg: if you initialized 5 validators the Peers value looks like this:
 
 ```shell
 ...
@@ -165,7 +165,7 @@ Once you have executed the command above, you should see something similar to th
 ... msg="Previous BaseFee:17793 GasUsed:0 GasLimit:30000000" ...
 ```
 
-The whole process should take around 5 minutes to complete (you can change the speed of this process to be more realistic by changing some hardhat configurations, see the [Speeding up hardhat blocks](#speeding-up-hardhat-blocks) section for more details). At the end of the process, you should see something similar to this being displayed in the validators console:
+The whole process should take around 5 minutes to complete (you can change the speed of this process to be more realistic by changing some hardhat configurations, see the [Changing the hardhat blocks frequency](#changing-the-hardhat-blocks-frequency) section for more details). At the end of the process, you should see something similar to this being displayed in the validators console:
 
 ```shell
 ... msg="ProcessValidatorSetCompleted()" ...
@@ -202,7 +202,7 @@ Inside the bridge folder, you will be able to find some useful hardhat scripts t
 npx hardhat --help
 ```
 
-### Speeding up hardhat blocks
+### Changing the hardhat blocks frequency
 
 By default the `deploy` command sets the ethereum block interval to `2500 ms` for you. You can change the speed of the ETHDKG ceremony by changing hardhat mined blocks frequency by executing the following command inside the bridge folder (`cd ./bridge`):
 
