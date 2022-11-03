@@ -165,7 +165,7 @@ Once you have executed the command above, you should see something similar to th
 ... msg="Previous BaseFee:17793 GasUsed:0 GasLimit:30000000" ...
 ```
 
-The whole process should take around 15 minutes to complete (you can speed up this process by changing some hardhat configurations, see the [Speeding up hardhat blocks](#speeding-up-hardhat-blocks) section for more details). At the end of the process, you should see something similar to this being displayed in the validators console:
+The whole process should take around 5 minutes to complete (you can change the speed of this process to be more realistic by changing some hardhat configurations, see the [Speeding up hardhat blocks](#speeding-up-hardhat-blocks) section for more details). At the end of the process, you should see something similar to this being displayed in the validators console:
 
 ```shell
 ... msg="ProcessValidatorSetCompleted()" ...
@@ -204,7 +204,7 @@ npx hardhat --help
 
 ### Speeding up hardhat blocks
 
-You can speed up the ETHDKG ceremony by changing hardhat mined blocks frequency by executing the following command inside the bridge folder (`cd ./bridge`):
+By default the `deploy` command sets the ethereum block interval to `2500 ms` for you. You can change the speed of the ETHDKG ceremony by changing hardhat mined blocks frequency by executing the following command inside the bridge folder (`cd ./bridge`):
 
 ```shell
 npx hardhat --network dev set-local-environment-interval-mining --interval AMOUNT_IN_MILLISECONDS
