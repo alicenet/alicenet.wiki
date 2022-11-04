@@ -33,7 +33,6 @@ For organization-wide guidance see the [alicenet organization wiki](https://gith
 - [[Smart Contract Factory]]
 - [[Metamorphic Contracts]]
 - [[Alicenet Smart Contract Factory]]
-- [[Metamorphic Proxy Contract]]
 
 # Environments
 
