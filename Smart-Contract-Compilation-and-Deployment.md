@@ -1,4 +1,4 @@
-Before we dive into the details of how the AliceNet smart contract factory works, we need to review some concepts about the deployment of the smart contract. If you already know about the differences between the `creation Bytecode` and the `runtime Bytecode` and how a smart contract is deployed, feel free to skip this section.
+Before we dive into the details of how the AliceNet smart contract factory works, we need to review some concepts about the deployment of the smart contract. If you already know about the differences between the `creation bytecode` and the `runtime bytecode` and how a smart contract is deployed, feel free to skip this section.
  
 Contract Compilation and Bytecodes
 --------------------
@@ -7,8 +7,8 @@ Upon a Smart Contract compilation, any code will be compiled into EVM opcodes. T
 
 From the compilation, two arrays of bytes with the beforementioned EVM opcodes (bytecodes) are generated:
 
-- Runtime Bytecode
-- Creation Bytecode
+- Runtime bytecode
+- Creation bytecode
 
 Let now analyze the runtime and creation bytecode for the following smart contract written in solidity:
 
@@ -29,7 +29,7 @@ For the example above the runtime bytecode is:
 6080604052600080fdfea26469706673582212209a4abe04ec0a018b5dae76c89076a279d96e8930a84eba900e6b4cb494ab638c64736f6c63430008100033
 ```
 
-The Runtime Bytecode is the code that will be stored on-chain and it holds the logic of the smart contract.
+The Runtime bytecode is the code that will be stored on-chain and it holds the logic of the smart contract.
 
 ### Creation Bytecode
 
@@ -41,7 +41,7 @@ For the example above the `creation bytecode` is:
 ```
 > The code separated in the second line is the included runtime bytecode.
 
-The Creation Bytecode is the code that initializes the logic and state and deploys the previous runtime bytecode to the Ethereum network. I.e, when a creation bytecode is executed by the Ethereum node, it will return the runtime bytecode that will be actually stored by the nodes.
+The Creation bytecode is the code that initializes the logic and state and deploys the previous runtime bytecode to the Ethereum network. I.e, when a creation bytecode is executed by the Ethereum node, it will return the runtime bytecode that will be actually stored by the nodes.
 
 The `creation byteCode` is composed of:
 
@@ -105,14 +105,14 @@ To create contracts with this method CREATE EVM opcode must be used.
 
 #### CREATE2
 
-With CREATE2 method, the address of the contract is calculated at deployment time based on the following parameters:
+With the `CREATE2` method, the address of the contract is calculated at deployment time based on the following parameters:
 
 - Fixed string 0xff
 - Address of its creator (sender) 
 - The salt (a random bytes32)
 - Contract's creation code along with initialization parameters
 
-The CREATE2 method is more reliable in pre-computing an address of a smart contract than the normal `CREATE`. CREATE2 has many benefits, including the creation of metamorphic contracts and better access control mechanism.
+The CREATE2 method is more reliable in pre-computing an address of a smart contract than the normal `CREATE`. CREATE2 has many benefits, including the creation of metamorphic contracts and a better access control mechanism.
 
 The following code shows how to compute an address of a contract generated via CREATE2:
 
