@@ -67,8 +67,8 @@ The transaction will execute two consecutive operations:
 
 Upon the transaction being received, the standard initialization procedure does the following:
 
-- Runs the code in the contract's constructor
 - Set storage values
+- Runs the code in the contract's constructor
 - Set contract value (if the contract has a payable fallback function)
 - Copies the code for the rest of the contract into memory and returns it.
 
