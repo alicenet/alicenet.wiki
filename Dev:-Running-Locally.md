@@ -76,46 +76,55 @@ In order to deploy the AliceNet smart contracts on your local ethereum network, 
 The command above will also register the validators created by the [init](#setup-test-environment) command and setup some AliceNet configurations in the smart contracts. After the command is executed, you should see something like this on your terminal:
 
 ```shell
-Deployed AliceNetFactory at address: 0x0b1F9c2b7bED6Db83295c7B5158E3806d67eC5bc, gasCost: 2829027
-Deployed ALCA at address: 0x19B1C5d5C0CC03aADBC3C3A5aB8d0ABA34AeD0Fc, gasCost: 2829027
-Deployed ATokenBurner with proxy at 0x75E39fEEa676DBAe11Da1Ab5452510c04eC35FA2, gasCost: 475212
-Deployed ATokenMinter with proxy at 0xb95e07ae46Fa2274cAd21b989b00FC0913749403, gasCost: 438164
-Deployed Distribution with proxy at 0x0200855f9FdB1bE7aB1A945D65d1cF35eDa0Bed2, gasCost: 636954
-Deployed Dynamics with proxy at 0x7594465457d6b870039543345210A602E9f2d299, gasCost: 2279559
-Deployed Foundation with proxy at 0x0b094A44994b28f21a7068BA104C192643B42439, gasCost: 772590
-Deployed Governance with proxy at 0x9cd25e05b55BD08B22c4302D542a30BD5273aB97, gasCost: 323015
-Deployed InvalidTxConsumptionAccusation with proxy at 0x2C37fAC6241D6A96106E2777820C7EEd4Bef3776, gasCost: 2964835
-Deployed LiquidityProviderStaking with proxy at 0xE426557C98f5A75bcBA6A8a677e6848E81a4e833, gasCost: 4701858
-Deployed MultipleProposalAccusation with proxy at 0x26AFe9e5536A6102c43fEd6Be329734e70437198, gasCost: 1489499
-Deployed PublicStaking with proxy at 0x0F27E1c790d776CE13eF852623E2Bc6AcE1b9d4B, gasCost: 4701570
-Deployed Snapshots with proxy at 0x0418C73320d1Bc86fad09f7125250Af3aD2c29eF, gasCost: 3651507
-Deployed StakingPositionDescriptor with proxy at 0x70a8944A142A03fC62889B6206c801b171Ade659, gasCost: 1238100
-Deployed ValidatorPool with proxy at 0x5D48E7935F895c1dC92c19F160Ef54e5C735EDA8, gasCost: 4850666
-Deployed ValidatorStaking with proxy at 0xe37c14a34907f8Fcb99243AaeC4842FBb1ce1965, gasCost: 4848206
-Deployed ETHDKGAccusations with proxy at 0x167Eb24B7b51f9322a4A2EfCC849310550BE86cD, gasCost: 4591645
-Deployed ETHDKGPhases with proxy at 0xb701ce9AaF414Beb3Ed11422eEa6D1f08c5e995f, gasCost: 3569286
-Deployed ETHDKG with proxy at 0x9a757acedE2bD60bd09b57163595078636c2bC36, gasCost: 3565759
-total gas used: 47927452
+Deploying legacy token
+Deployed legacy token at: 0x0b1F9c2b7bED6Db83295c7B5158E3806d67eC5bc
+Minted 320000000000000000000000000 legacyTokens for user: 0x546F99F244b7B58B855330AE0E2BC1b30b41302F
+
+Deployed AliceNetFactory at address: 0x77D7c620E3d913AA78a71acffA006fc1Ae178b66, gasCost: 3034994
+Deployed ALCA at address: 0x225ac9FF33b8AfCDD15d8Da9b4781b0469C26C9e, gasCost: 3034994
+Deployed ALCABurner with proxy at 0x975ff51b3FCe1F594f3635E9a98A29903D49B310, gasCost: 551522
+Deployed ALCAMinter with proxy at 0x48fC48655d9e3e2F60392FAf915C7f22F2Eb9E46, gasCost: 514486
+Deployed BridgePoolFactory with proxy at 0xC49c17513a1Df90153631E50C4f268eF60c2f57D, gasCost: 1511068
+Deployed Dynamics with proxy at 0x794374623ACc31Be9F902caFea996A493c103BbB, gasCost: 2375655
+Deployed Foundation with proxy at 0x5f4B62934cbE32c4aF4f0D7d80e7CCd6eC6bb76b, gasCost: 988256
+Deployed Governance with proxy at 0x3DBb391c284ecED5E686F5a501F318C78e86fB97, gasCost: 397880
+Deployed InvalidTxConsumptionAccusation with proxy at 0x2Ca0776A57120853DE944ed2D61A1257bB8c9dEF, gasCost: 3280024
+Deployed LiquidityProviderStaking with proxy at 0x87805ccF525af78A4397c3B683587C237C52Bf9D, gasCost: 5031096
+Deployed MultipleProposalAccusation with proxy at 0xf8f385bC98720987CC9aB1178BaF41E4ba2b84Ba, gasCost: 1577153
+Deployed PublicStaking with proxy at 0x093d8C519a20f3943A15EdE0200937Ef7d3f7806, gasCost: 5030808
+Deployed Snapshots with proxy at 0xb1d6998085D11B94c46b54968C1a918E91eeADbd, gasCost: 3780152
+Deployed StakingPositionDescriptor with proxy at 0x4131ae4aC72Ab96650095396fFc021497f8DaB0E, gasCost: 1311332
+Deployed ValidatorPool with proxy at 0x9048752EA40687Fdfa34a7af30aedDb89A121be9, gasCost: 4975870
+Deployed ValidatorStaking with proxy at 0xAAa889c1f78728B5b92dE2eef2B694e7f289343C, gasCost: 4911377
+Deployed ALCB at 0x98D42edc257ACE8D1f59572e7f450FF7fE20347e, gasCost: 2628571
+Deployed Distribution with proxy at 0x4aECe4d20390AC26d2C4f46706Ee68F8DFDB00A6, gasCost: 716538
+Deployed ETHDKGAccusations with proxy at 0x2Db8531C38490E0A57145898AbCb5dc2C8a18Adb, gasCost: 4713117
+Deployed ETHDKGPhases with proxy at 0xC431f70E582e683B866Da909217102CE4DA3Cdd8, gasCost: 3693233
+Deployed ETHDKG with proxy at 0xf7975904422FF83B13369676243E8B84B55b3270, gasCost: 3806571
+Deployed Lockup at 0x9C70E386b3511878F95EB57eB5E1656aF5Dd0b9f, gasCost: 4048710
+Deployed StakingRouterV1 at 0xc38761437597b72642fA81AC5e68EF00Db453dF0, gasCost: 773179
+total gas used: 59651592
 
 Funding validators
-account 0xBfd3d6F1603fEF9A20338751e00071ebC64d41ad now has 100000000000000000000 ether
-account 0xdA9Ae81E05Fa0d1990703eF123Bf1767555FC2cf now has 100000000000000000000 ether
-account 0xbe2D0B73F1033da64821C064Fe0Db423096Dd9c1 now has 100000000000000000000 ether
-account 0x67e198825C6992bE67B8CF37E202ee1599eA1dEA now has 100000000000000000000 ether
-account 0x6eeaBe60001476775F9ec60E3bff238b719132dD now has 100000000000000000000 ether
+account 0xc74EdeAdbB42CbB6fb76f233C8641EB681a5126C now has 100000000000000000000 ether
+account 0x4f200E83cEA6aa4e6b55dD917523050fF97ac978 now has 100000000000000000000 ether
+account 0x511D5CC04F7b34C02F7D964d4AeB4eC83ad2A11b now has 100000000000000000000 ether
+account 0xcf8737f8920F3655067B29a33033581DD42a57c8 now has 100000000000000000000 ether
+account 0x9d401297077Cc953cC9FCE8aA8e104168b6C1443 now has 100000000000000000000 ether
+Created the bonus position for the lockup contract with: 2000000 ALCA
 
-ALCB/BToken address:  0x756AfCc7df19544D7884b969a36b0761863154bC
+
+Setting the setMinimumIntervalBetweenSnapshots to 10
 
 Registering Validators
  [
-  '0x67e198825C6992bE67B8CF37E202ee1599eA1dEA',
-  '0x6eeaBe60001476775F9ec60E3bff238b719132dD',
-  '0xBfd3d6F1603fEF9A20338751e00071ebC64d41ad',
-  '0xbe2D0B73F1033da64821C064Fe0Db423096Dd9c1',
-  '0xdA9Ae81E05Fa0d1990703eF123Bf1767555FC2cf'
+  '0x4f200E83cEA6aa4e6b55dD917523050fF97ac978',
+  '0x511D5CC04F7b34C02F7D964d4AeB4eC83ad2A11b',
+  '0x9d401297077Cc953cC9FCE8aA8e104168b6C1443',
+  '0xc74EdeAdbB42CbB6fb76f233C8641EB681a5126C',
+  '0xcf8737f8920F3655067B29a33033581DD42a57c8'
 ]
-
-Setting the setMinimumIntervalBetweenSnapshots to 10
+Registered Validators successfully
 ```
 
 In case you want to interact with ALCB and ALCA tokens using metamask and the AliceNet wallet, save the addresses of the `AliceNetFactory`, `ALCA`, and `ALCB` contracts. In the example above, they are at: `0x0b1F9c2b7bED6Db83295c7B5158E3806d67eC5bc`, `0x4426F1939966427C436c565a4532e41028c60301` and `0x3e4b55722e041c0FC55A90B6EBa50EA5d3f7c02A` respectively.
