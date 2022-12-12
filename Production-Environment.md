@@ -1,7 +1,24 @@
-The alicenet production environment currently consists of layer 1 and layer 2 systems. Layer 1 is on Ethereum, and Layer 2 is on the aliceNet network.
+The alicenet production environment currently consists of layer 1 and layer 2 systems. The layer 1 is on Ethereum, and Layer 2 is on the AliceNet network.
 
 # Ethereum Smart Contracts
 
-All contracts currently run on the [Ethereum main net](https://ethereum.org/en/).
+All contracts currently run on the [Ethereum Mainnet](https://ethereum.org/en/).
 
-WIP!
+| Contract           | Proxy                                                                                                                    | Implementation                                                                                                           |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
+| AliceNet Factory   | -                                                                                                                        | [4b6dF6B299fB6414f45719E0d9e1889269a7843E](https://etherscan.io/address/0x4b6dF6B299fB6414f45719E0d9e1889269a7843E#code) |
+| ALCA               | -                                                                                                                        | [Bb556b0eE2CBd89ed95DdEA881477723A3Aa8F8b](https://etherscan.io/address/0xBb556b0eE2CBd89ed95DdEA881477723A3Aa8F8b#code) |
+| ALCABurner         | [10aCE9f1307530e3aE35A428ecC629b46ecA1a43](https://etherscan.io/address/0x10aCE9f1307530e3aE35A428ecC629b46ecA1a43#code) | [cE54a4ACCBE1A2fcD0EaE423cEB51E94ab0c1E12](https://etherscan.io/address/0xcE54a4ACCBE1A2fcD0EaE423cEB51E94ab0c1E12#code) |
+| ALCAMinter         | [c77fED1A4EF911b8649f395B1F458A1888EcF196](https://etherscan.io/address/0xc77fED1A4EF911b8649f395B1F458A1888EcF196#code) | [2a496acb89449A7961Ad8e5eA29f85a099340dC4](https://etherscan.io/address/0x2a496acb89449A7961Ad8e5eA29f85a099340dC4#code) |
+| Dynamics           | [E4De5794CAD2A6a1Dea58C1D00173d17Fe0Ad9B0](https://etherscan.io/address/0xE4De5794CAD2A6a1Dea58C1D00173d17Fe0Ad9B0#code) | [694Cba5773926d5d27049ee6F597AC2382BFeDB2](https://etherscan.io/address/0x694Cba5773926d5d27049ee6F597AC2382BFeDB2#code) |
+| Foundation         | [43f1D9bb7fb22df68c3CE9c3103e62Ddb9eba977](https://etherscan.io/address/0x43f1D9bb7fb22df68c3CE9c3103e62Ddb9eba977#code) | [2E72e074252aAF4ff05244dE8b51F05bbD7aab62](https://etherscan.io/address/0x2E72e074252aAF4ff05244dE8b51F05bbD7aab62#code) |
+| Public Staking     | [65683990415A669a7ecbD877240818EE458d0f09](https://etherscan.io/address/0x65683990415A669a7ecbD877240818EE458d0f09)      | [3EDCaA9005DAe58F911C257c9Dbf6113e1BbEE74](https://etherscan.io/address/0x3EDCaA9005DAe58F911C257c9Dbf6113e1BbEE74#code) |
+| Snapshots          | [59BfeF35625EFfAB7Cd126De34F16e084E5A7B77](https://etherscan.io/address/0x59BfeF35625EFfAB7Cd126De34F16e084E5A7B77)      | [88d820dc55688b621Ad5E0854d5b3DcAb7dF7688](https://etherscan.io/address/0x88d820dc55688b621Ad5E0854d5b3DcAb7dF7688#code) |
+| Staking Descriptor | [E96812D95Dc58d819b6418f8b355f553AAF86941](https://etherscan.io/address/0xE96812D95Dc58d819b6418f8b355f553AAF86941#code) | [083D865583012E4534B50b6207eCf954deb65807](https://etherscan.io/address/0x083D865583012E4534B50b6207eCf954deb65807#code) |
+| Validator Pool     | [d39c443aedfDC3C663A36473952f9cFbEECaeC69](https://etherscan.io/address/0xd39c443aedfDC3C663A36473952f9cFbEECaeC69#code) | [c43DfF66C2862f736600BeD060241705D124f9fb](https://etherscan.io/address/0xc43DfF66C2862f736600BeD060241705D124f9fb#code) |
+| Validator Staking  | [0Dab7703C5B6ddDeE3fFB70494Dd41517db0c064](https://etherscan.io/address/0x0Dab7703C5B6ddDeE3fFB70494Dd41517db0c064)      | [6da2ef72885D883356ae9a127d33660337a00A8d](https://etherscan.io/address/0x6da2ef72885D883356ae9a127d33660337a00A8d#code) |
+| ETHDKG Accusations | [7bD65A29b402ff793716AF22a228d38E669b3aCA](https://etherscan.io/address/0x7bD65A29b402ff793716AF22a228d38E669b3aCA#code) | [8E05A2141F876EBcAcc7b528CFdCF2DCCE0b80a1](https://etherscan.io/address/0x8E05A2141F876EBcAcc7b528CFdCF2DCCE0b80a1#code) |
+| ETHDKG Phases      | [81A2429fA890A6fD2F2c2C7B0C8FEf5fbeAe372B](https://etherscan.io/address/0x81A2429fA890A6fD2F2c2C7B0C8FEf5fbeAe372B)      | [AdB4f61C9Fb1f0811BF29AF28Db137f91107b063](https://etherscan.io/address/0xAdB4f61C9Fb1f0811BF29AF28Db137f91107b063#code) |
+| ETHDKG             | [f42726EA8a5316587e945ACaB3687830ec2752d0](https://etherscan.io/address/0xf42726EA8a5316587e945ACaB3687830ec2752d0)      | [286fF47396db1825b67B7fBa06EE08aeE755eadF](https://etherscan.io/address/0x286fF47396db1825b67B7fBa06EE08aeE755eadF#code) |
+| Lockup             | -                                                                                                                        | [D4E53d48Cb943Efd4F913862D38BDAe3fcBBD036](https://etherscan.io/address/0xD4E53d48Cb943Efd4F913862D38BDAe3fcBBD036#code) |
+| ValidatorStakingV1 | -                                                                                                                        | [B00b635f87B9c0Aa19aB023d63cDfD6f9bb562A7](https://etherscan.io/address/0xB00b635f87B9c0Aa19aB023d63cDfD6f9bb562A7#code) |
