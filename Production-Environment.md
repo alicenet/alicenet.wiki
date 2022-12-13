@@ -4,6 +4,8 @@ The alicenet production environment currently consists of layer 1 and layer 2 sy
 
 All contracts currently run on the [Ethereum Mainnet](https://ethereum.org/en/).
 
+> Some of the AliceNet smart contracts are behind a Proxy for future upgradability. Proxy contracts are a simple wrapper or `proxy` which users interact with directly and is in charge of forwarding transactions to and from the second contract, which contains the `implementation` logic. Therefore, if you need to interact with a smart contract that is behind a Proxy (e.g `Public Staking`), do it using it's proxy address instead of the Implementation address! More general information about proxies can be seen [here](https://docs.openzeppelin.com/upgrades-plugins/1.x/proxies#upgrading-via-the-proxy-pattern).
+
 | Contract           | Proxy                                                                                                                    | Implementation                                                                                                           |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
 | AliceNet Factory   | -                                                                                                                        | [4b6dF6B299fB6414f45719E0d9e1889269a7843E](https://etherscan.io/address/0x4b6dF6B299fB6414f45719E0d9e1889269a7843E#code) |
