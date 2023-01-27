@@ -35,5 +35,5 @@ For organization-wide guidance see the [alicenet organization wiki](https://gith
 - [[Alicenet Smart Contract Factory]]
 
 # Environments
-
+- [[Testnet Environment]]
 - [[Production Environment]]
