@@ -13,8 +13,8 @@ Make sure to change your wallet plugin (e.g Metamask) to connect to the Goerli e
 | Contract           | Proxy                                                                                                                    | Implementation                                                                                                           |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
 | AliceNet Factory   | -    | [0x7670D3C27a3D02958388cA81b0874B9772FACD61](https://goerli.etherscan.io/address/0x7670D3C27a3D02958388cA81b0874B9772FACD61#code) |
-| Legacy Token/MadToken faucet | - | [0x6f14CEe6502E0bDdB50FE9727294235655c86517](https://goerli.etherscan.io/token/0x6f14CEe6502E0bDdB50FE9727294235655c86517)|
-| ALCA               | -    | [0xe7B2F9fE8E39BD9097344648A5BfC839359D253c](https://goerli.etherscan.io/address/0xe7B2F9fE8E39BD9097344648A5BfC839359D253c#code) |
+| Legacy Token/MadToken faucet | - | [0xAbe16Dc8A4698c725e96Bc821d2D31677b0B7459](https://goerli.etherscan.io/address/0xAbe16Dc8A4698c725e96Bc821d2D31677b0B7459)|
+| ALCA               | -    | [0xa5b687FeC6612F5fd43DAd517e21b2b069cE1A02](https://goerli.etherscan.io/address/0xa5b687FeC6612F5fd43DAd517e21b2b069cE1A02#code) |
 | ALCB               | -    | [0x3Ef3dd59019eAD2D173c259BE9C1b517c82F8BEC](https://goerli.etherscan.io/address/0x3Ef3dd59019eAD2D173c259BE9C1b517c82F8BEC#code) |
 | ALCABurner         | [0x0275E7505691392Ee4655cC43ff8EA7965287f2B](https://goerli.etherscan.io/address/0x0275E7505691392Ee4655cC43ff8EA7965287f2B#code) | [0xaFcfA452A342F1475e44890A554590b92b453D65](https://goerli.etherscan.io/address/0xaFcfA452A342F1475e44890A554590b92b453D65#code) |
 | ALCAMinter         | [0x0c8b6b8fE325B5bCF5182F4b27Cb2F8A6fc07dc8](https://goerli.etherscan.io/address/0x0c8b6b8fE325B5bCF5182F4b27Cb2F8A6fc07dc8#code) | [0x0A172d387b4f5E7082eb526005AF57e9D7F7d6e6](https://goerli.etherscan.io/address/0x0A172d387b4f5E7082eb526005AF57e9D7F7d6e6#code) |
