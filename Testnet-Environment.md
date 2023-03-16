@@ -6,7 +6,7 @@ Make sure to change your wallet plugin (e.g Metamask) to connect to the Goerli e
 
 # Goerli Smart Contracts
 
-We have Uniswap V3 Goerli Pools for  the ALCA, and the Legacy Token. Change your metamask plugin to the Goerli network and use the addresses below to in the https://app.uniswap.org/#/swap to aquire the faucets using GoerliETH. You can aquire ALCB faucets directly on the ALCB contract via the `mint` method.
+We have Uniswap V3 Goerli Pools for the ALCA, and the Legacy Token. Change your metamask plugin to the Goerli network and use the addresses below in the https://app.uniswap.org/#/swap to acquire the faucets using GoerliETH. You can acquire ALCB faucets directly on the ALCB contract via the `mint` method.
 
 | AliceNet Factory Deployment Block|
 |---|
